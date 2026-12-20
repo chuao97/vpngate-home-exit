@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.1.0（未发布）
+## v0.1.0
 
 - 首个脱敏通用版：前置 YAML + VPN Gate 列表 → FlClash/Mihomo 链式配置。
 - TCP-only、去共享假证书、前置自动组排除 anytls 并优先日本 vless。
