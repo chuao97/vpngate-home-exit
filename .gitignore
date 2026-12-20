@@ -1,0 +1,8 @@
+# 含凭据的文件，永远不要提交
+front.yaml
+*.local.yaml
+home-exit.yaml
+output*.yaml
+scores.json
+*.csv
+__pycache__/

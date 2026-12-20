@@ -1,0 +1,25 @@
+# 示例前置文件：把这里换成你自己的前置节点（从你的订阅导出）。
+# 真实文件里有你的凭据，命名为 front.yaml 并放在仓库目录外，或确认已被 .gitignore 忽略。
+proxies:
+  - name: "日本01-example"
+    type: vless
+    server: jp1.example.com
+    port: 443
+    uuid: 00000000-0000-0000-0000-000000000000
+    network: tcp
+    tls: true
+    servername: jp1.example.com
+  - name: "日本02-example"
+    type: vless
+    server: jp2.example.com
+    port: 443
+    uuid: 00000000-0000-0000-0000-000000000000
+    network: tcp
+    tls: true
+    servername: jp2.example.com
+  - name: "香港01-example-anytls"
+    type: anytls
+    server: hk1.example.com
+    port: 443
+    password: "example-password"
+    sni: hk1.example.com
