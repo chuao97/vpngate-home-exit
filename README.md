@@ -1,4 +1,4 @@
-# 家宽出口生成器（home-exit-flclash）
+# 家宽出口生成器（vpngate-home-exit）
 
 把你自己的前置代理（机场节点）和 VPN Gate 公益家宽串起来，生成一份 FlClash / Mihomo 能直接导入的配置：
 

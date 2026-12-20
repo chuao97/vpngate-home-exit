@@ -57,7 +57,7 @@ def read_vpngate_rows(csv_path, url):
     if csv_path:
         text = open(csv_path, encoding="utf-8", errors="replace").read()
     else:
-        req = urllib.request.Request(url, headers={"User-Agent": "home-exit-flclash"})
+        req = urllib.request.Request(url, headers={"User-Agent": "vpngate-home-exit"})
         text = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "replace")
     lines = [l for l in text.splitlines() if not l.startswith("*")]
     return list(csv.DictReader(io.StringIO("\n".join(lines))))
